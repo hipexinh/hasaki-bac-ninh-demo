@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-pages/
+data/
+runtime/
+.research/
+.env*
+test-results/
+playwright-report/
+artifacts/
