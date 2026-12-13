@@ -1,6 +1,6 @@
 # Dữ liệu, nghiệp vụ và nguồn mẫu
 
-Cửa hàng khởi tạo với 3 danh mục, 6 thương hiệu, 5 sản phẩm và 7 SKU từ `shared/storefront-catalog.ts`. Trang Nghiên cứu sử dụng bộ dữ liệu mô phỏng gồm 8 nhóm, 160 sản phẩm, 320 SKU, 200 hồ sơ và 5.000 sự kiện. Script sinh bộ dữ liệu nghiên cứu cố định trong `shared/seed.ts`. Lệnh `npm run data:export` tạo `data/dataset.json` để dùng trong báo cáo.
+Cửa hàng khởi tạo từ `shared/storefront-catalog.ts`, gồm các danh mục, thương hiệu, sản phẩm và SKU đang dùng để trình diễn. Trang Nghiên cứu sử dụng bộ dữ liệu mô phỏng gồm 8 nhóm, 160 sản phẩm, 320 SKU, 200 hồ sơ và 5.000 sự kiện. Script sinh bộ dữ liệu nghiên cứu cố định trong `shared/seed.ts`. Lệnh `npm run data:export` tạo `data/dataset.json` để dùng trong báo cáo.
 
 ## Cấu trúc SQLite
 
